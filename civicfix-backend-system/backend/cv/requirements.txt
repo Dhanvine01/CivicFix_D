@@ -1,0 +1,2 @@
+open-image-models[onnx]==0.6.0
+rapidocr-onnxruntime==1.2.3

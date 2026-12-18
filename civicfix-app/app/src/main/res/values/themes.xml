@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CivicFix" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/civic_navy</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/civic_navy_container</item>
+        <item name="colorOnPrimaryContainer">@color/civic_on_navy_container</item>
+
+        <item name="colorSecondary">@color/civic_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/civic_teal_container</item>
+        <item name="colorOnSecondaryContainer">@color/civic_on_teal_container</item>
+
+        <item name="android:colorBackground">@color/civic_background</item>
+        <item name="colorSurface">@color/civic_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/civic_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/civic_outline</item>
+        <item name="colorOutlineVariant">@color/civic_outline_subtle</item>
+
+        <item name="colorError">@color/civic_error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/civic_error_bg</item>
+        <item name="colorOnErrorContainer">@color/civic_error</item>
+
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.CivicFix.Splash" parent="Theme.CivicFix">
+        <item name="android:windowBackground">@color/civic_navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

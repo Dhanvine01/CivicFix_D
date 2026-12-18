@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CivicFix</string>
+    <string name="app_tagline">ಪಾರದರ್ಶಕ ನಾಗರಿಕ ಸಮಸ್ಯೆ ವರದಿ ಮತ್ತು ಪರಿಹಾರ</string>
+
+    <!-- Splash -->
+    <string name="splash_verifying_session">ನಿಮ್ಮ ಸೆಷನ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="splash_connection_error_title">CivicFix ಸರ್ವರ್ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ</string>
+    <string name="splash_retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="splash_open_server_settings">ಸರ್ವರ್ URL ಹೊಂದಿಸಿ</string>
+    <string name="splash_go_to_login">ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
+
+    <!-- Auth Common -->
+    <string name="label_full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="label_email">ಇಮೇಲ್ ವಿಳಾಸ</string>
+    <string name="label_phone_optional">ಫೋನ್ ಸಂಖ್ಯೆ (ಐಚ್ಛಿಕ)</string>
+    <string name="label_password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="label_confirm_password">ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ</string>
+
+    <!-- Login -->
+    <string name="login_title">ಮತ್ತೆ ಸ್ವಾಗತ</string>
+    <string name="login_subtitle">ನಾಗರಿಕ ಅಥವಾ ಪೌರಾಡಳಿತ ಅಧಿಕಾರಿಯಾಗಿ ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
+    <string name="login_button">ಸೈನ್ ಇನ್</string>
+    <string name="login_loading">ಸೈನ್ ಇನ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="login_no_account">CivicFix ಗೆ ಹೊಸಬರೇ?</string>
+    <string name="login_create_account">ನಾಗರಿಕ ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="login_server_url_label">ಸರ್ವರ್: %1$s</string>
+    <string name="cd_server_settings">ಸರ್ವರ್ URL ಹೊಂದಿಸಿ</string>
+    <string name="cd_civicfix_logo">CivicFix ಲೋಗೋ</string>
+    <string name="cd_navigate_back">ಹಿಂದಕ್ಕೆ ಹೋಗಿ</string>
+
+    <!-- Registration -->
+    <string name="register_title">ನಾಗರಿಕ ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="register_subtitle">ನಿಮ್ಮ ಪ್ರದೇಶದ ನಾಗರಿಕ ಮೂಲಸೌಕರ್ಯ ಸಮಸ್ಯೆಗಳನ್ನು ವರದಿ ಮಾಡಿ ಮತ್ತು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ</string>
+    <string name="register_password_helper">ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳು ಅಗತ್ಯವಿದೆ</string>
+    <string name="register_button">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="register_loading">ಖಾತೆ ರಚಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="register_have_account">ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ?</string>
+    <string name="register_sign_in">ಸೈನ್ ಇನ್</string>
+
+    <!-- Validation & Common Actions -->
+    <string name="error_name_required">ಪೂರ್ಣ ಹೆಸರು 2 ರಿಂದ 120 ಅಕ್ಷರಗಳ ನಡುವೆ ಇರಬೇಕು.</string>
+    <string name="error_email_invalid">ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="error_phone_invalid">ಫೋನ್ ಸಂಖ್ಯೆ 7–20 ಅಂಕಿಗಳಾಗಿರಬೇಕು.</string>
+    <string name="error_password_min">ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು.</string>
+    <string name="error_password_required">ಪಾಸ್‌ವರ್ಡ್ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="error_password_mismatch">ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.</string>
+    <string name="error_session_expired">ನಿಮ್ಮ ಸೆಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</string>
+    <string name="error_network_unreachable">%1$s ನಲ್ಲಿ ಸರ್ವರ್ ತಲುಪಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್ ಮತ್ತು ಸರ್ವರ್ URL ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="error_unexpected">ಏನೋ ತಪ್ಪಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="action_logout">ಸೈನ್ ಔಟ್</string>
+    <string name="logout_confirm_title">ಸೈನ್ ಔಟ್</string>
+    <string name="logout_confirm_message">ನೀವು CivicFix ನಿಂದ ಸೈನ್ ಔಟ್ ಮಾಡಲು ಬಯಸುವಿರಾ?</string>
+    <string name="action_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="action_retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="action_save">ಉಳಿಸಿ</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_my_complaints">ದೂರುಗಳು</string>
+    <string name="nav_notifications">ಸೂಚನೆಗಳು</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="nav_feed">ಫೀಡ್</string>
+    <string name="nav_map">ನಕ್ಷೆ</string>
+    <string name="nav_governance">ಆಡಳಿತ</string>
+    <string name="nav_admin_dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="nav_admin_complaints">ದೂರುಗಳು</string>
+    <string name="nav_admin_escalated">ಏರಿಕೆ</string>
+    <string name="nav_admin_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="nav_dept_dashboard">ಮುಖಪುಟ</string>
+    <string name="nav_dept_issues">ನಿಯೋಜಿತ</string>
+    <string name="nav_dept_analytics">ವಿಶ್ಲೇಷಣೆ</string>
+    <string name="nav_dept_profile">ಪ್ರೊಫೈಲ್</string>
+
+    <!-- Citizen Dashboard -->
+    <string name="greeting_morning">ಶುಭೋದಯ</string>
+    <string name="greeting_afternoon">ಶುಭ ಮಧ್ಯಾಹ್ನ</string>
+    <string name="greeting_evening">ಶುಭ ಸಂಜೆ</string>
+    <string name="dashboard_subtitle">ನಿಮ್ಮ ನಾಗರಿಕ ದೂರುಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಪ್ರದೇಶವನ್ನು ಸುಧಾರಿಸಿ</string>
+    <string name="dashboard_report_cta_title">ನಾಗರಿಕ ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿ</string>
+    <string name="dashboard_report_cta_subtitle">ಫೋಟೋ ತೆಗೆಯಿರಿ, GPS ಸ್ಥಳ ಸೆರೆಹಿಡಿಯಿರಿ ಮತ್ತು ಅಧಿಕಾರಿಗಳಿಗೆ ಸಲ್ಲಿಸಿ</string>
+    <string name="dashboard_overview_section">ನಿಮ್ಮ ದೂರುಗಳ ಅವಲೋಕನ</string>
+    <string name="stat_total">ಒಟ್ಟು</string>
+    <string name="stat_pending">ಬಾಕಿ ಇದೆ</string>
+    <string name="stat_verified">ಪರಿಶೀಲಿಸಲಾಗಿದೆ</string>
+    <string name="stat_assigned">ನಿಯೋಜಿಸಲಾಗಿದೆ</string>
+    <string name="stat_in_progress">ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
+    <string name="stat_resolved">ಪರಿಹರಿಸಲಾಗಿದೆ</string>
+    <string name="stat_closed">ಮುಚ್ಚಲಾಗಿದೆ</string>
+    <string name="stat_rejected">ತಿರಸ್ಕರಿಸಲಾಗಿದೆ</string>
+    <string name="stat_escalated">ಏರಿಕೆ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="stat_unassigned">ನಿಯೋಜನೆಯಾಗಿಲ್ಲ</string>
+    <string name="dashboard_recent_section">ಇತ್ತೀಚಿನ ದೂರುಗಳು</string>
+    <string name="dashboard_view_all">ಎಲ್ಲವನ್ನೂ ನೋಡಿ</string>
+    <string name="dashboard_empty_title">ಇನ್ನೂ ಯಾವುದೇ ದೂರು ವರದಿಯಾಗಿಲ್ಲ</string>
+    <string name="dashboard_empty_message">ಗುಂಡಿ, ಹಾಳಾದ ಬೀದಿ ದೀಪ ಅಥವಾ ಕಸದ ಸಮಸ್ಯೆ ಕಂಡುಬಂದಿದೆಯೇ? ನಿಮ್ಮ ಮೊದಲ ದೂರು ದಾಖಲಿಸಿ.</string>
+    <string name="dashboard_empty_cta">ಮೊದಲ ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿ</string>
+    <string name="dashboard_error_title">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="dashboard_loading">ನಿಮ್ಮ ದೂರುಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="my_complaints_title">ನನ್ನ ದೂರುಗಳು</string>
+    <string name="notifications_title">ಸೂಚನೆಗಳು</string>
+    <string name="profile_title">ನನ್ನ ಪ್ರೊಫೈಲ್</string>
+    <string name="profile_account_section">ಖಾತೆಯ ವಿವರಗಳು</string>
+    <string name="profile_server_section">ಸರ್ವರ್ ಸಂಪರ್ಕ</string>
+    <string name="profile_configure_server">ಸರ್ವರ್ URL ಹೊಂದಿಸಿ</string>
+    <string name="profile_edit_button">ಪ್ರೊಫೈಲ್ ತಿದ್ದುಪಡಿ</string>
+    <string name="profile_change_password_button">ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ</string>
+    <string name="profile_civic_memory">CivicMemory ಪ್ರದೇಶದ ಇತಿಹಾಸ</string>
+    <string name="profile_accountability">ಸಾರ್ವಜನಿಕ ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="profile_notifications">ಸೂಚನೆಗಳು ಮತ್ತು ಎಚ್ಚರಿಕೆಗಳು</string>
+
+    <!-- Report Issue -->
+    <string name="report_title">ನಾಗರಿಕ ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿ</string>
+    <string name="report_subtitle">ವೇಗವಾದ ಪರಿಹಾರಕ್ಕಾಗಿ ನಿಖರ ವಿವರ ಮತ್ತು GPS ಸ್ಥಳ ನೀಡಿ</string>
+    <string name="report_step_category">1. ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ *</string>
+    <string name="report_step_details">2. ಸಮಸ್ಯೆಯ ವಿವರಗಳು *</string>
+    <string name="report_step_photo">3. ಫೋಟೋ ಪುರಾವೆ (ಐಚ್ಛಿಕ)</string>
+    <string name="report_step_location">4. GPS ಸ್ಥಳ ಮತ್ತು ವಿಳಾಸ *</string>
+    <string name="report_loading_categories">ವರ್ಗಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="report_title_hint">ಸಮಸ್ಯೆಯ ಶೀರ್ಷಿಕೆ (ಉದಾ., ಮುಖ್ಯ ರಸ್ತೆಯಲ್ಲಿ ದೊಡ್ಡ ಗುಂಡಿ)</string>
+    <string name="report_title_helper">5–200 ಅಕ್ಷರಗಳು</string>
+    <string name="report_description_hint">ಸಮಸ್ಯೆ, ತೀವ್ರತೆ ಮತ್ತು ಹತ್ತಿರದ ಗುರುತುಗಳನ್ನು ವಿವರಿಸಿ…</string>
+    <string name="report_description_helper">10–5000 ಅಕ್ಷರಗಳು</string>
+    <string name="report_btn_camera">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="report_btn_gallery">ಗ್ಯಾಲರಿಯಿಂದ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="report_btn_replace_photo">ಫೋಟೋ ಬದಲಿಸಿ</string>
+    <string name="report_btn_remove_photo">ತೆಗೆದುಹಾಕಿ</string>
+    <string name="report_ai_title">AI ಫೋಟೋ ಪತ್ತೆ</string>
+    <string name="report_ai_btn_analyze">AI ಮೂಲಕ ಫೋಟೋ ವಿಶ್ಲೇಷಿಸಿ</string>
+    <string name="report_ai_analyzing">AI ಮೂಲಕ ಫೋಟೋ ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="report_ai_btn_accept">ಸಲಹೆ ಸ್ವೀಕರಿಸಿ</string>
+    <string name="report_ai_btn_dismiss">ನಿರಾಕರಿಸಿ</string>
+    <string name="report_ai_btn_correct">ಬೇರೆ ವರ್ಗ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="report_ai_low_confidence_warning">ಕಡಿಮೆ AI ವಿಶ್ವಾಸ (%1$d%%). ದಯವಿಟ್ಟು ವರ್ಗವನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ನೀವೇ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="report_gps_idle_title">GPS ಸ್ಥಳ ಇನ್ನೂ ಸೆರೆಹಿಡಿಯಲಾಗಿಲ್ಲ</string>
+    <string name="report_gps_locked_title">GPS ಸ್ಥಳ ದೃಢೀಕರಿಸಲಾಗಿದೆ</string>
+    <string name="report_btn_capture_gps">ಪ್ರಸ್ತುತ GPS ಸೆರೆಹಿಡಿಯಿರಿ</string>
+    <string name="report_btn_refresh_gps">GPS ರಿಫ್ರೆಶ್ ಮಾಡಿ</string>
+    <string name="report_btn_pick_map">ನಕ್ಷೆಯಲ್ಲಿ ಹೊಂದಿಸಿ</string>
+    <string name="report_btn_preview_maps">ನಕ್ಷೆಯಲ್ಲಿ ನೋಡಿ</string>
+    <string name="report_address_hint">ರಸ್ತೆ ವಿಳಾಸ ಅಥವಾ ಹತ್ತಿರದ ಗುರುತು</string>
+    <string name="report_locality_hint">ಪ್ರದೇಶ / ವಾರ್ಡ್ / ಬಡಾವಣೆ (ಐಚ್ಛಿಕ)</string>
+    <string name="report_public_switch">ಸಾರ್ವಜನಿಕ CivicFeed ಮತ್ತು ನಕ್ಷೆಯಲ್ಲಿ ತೋರಿಸಿ</string>
+    <string name="report_submit_button">ದೂರು ಸಲ್ಲಿಸಿ</string>
+    <string name="report_submitting">ದೂರು ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="report_success_title">ದೂರು ಸಲ್ಲಿಸಲಾಗಿದೆ!</string>
+    <string name="report_success_view_details">ದೂರಿನ ವಿವರಗಳನ್ನು ನೋಡಿ</string>
+    <string name="report_success_back_dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಹಿಂತಿರುಗಿ</string>
+    <string name="report_success_report_another">ಮತ್ತೊಂದು ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿ</string>
+    <string name="error_category_required">ದಯವಿಟ್ಟು ಸಮಸ್ಯೆಯ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="error_issue_title_invalid">ಶೀರ್ಷಿಕೆ 5 ರಿಂದ 200 ಅಕ್ಷರಗಳ ನಡುವೆ ಇರಬೇಕು.</string>
+    <string name="error_issue_description_invalid">ವಿವರಣೆ 10 ರಿಂದ 5000 ಅಕ್ಷರಗಳ ನಡುವೆ ಇರಬೇಕು.</string>
+    <string name="error_gps_required">ಸಲ್ಲಿಸುವ ಮೊದಲು ಮಾನ್ಯವಾದ GPS ಸ್ಥಳ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="error_address_invalid">ವಿಳಾಸ 3 ರಿಂದ 500 ಅಕ್ಷರಗಳ ನಡುವೆ ಇರಬೇಕು.</string>
+
+    <!-- Duplicate Detection -->
+    <string name="report_dup_title">ಹತ್ತಿರದಲ್ಲಿ ಇದೇ ರೀತಿಯ ಸಮಸ್ಯೆಗಳು ಕಂಡುಬಂದಿವೆ</string>
+    <string name="report_dup_btn_support">ಇರುವ ದೂರಿಗೆ ಬೆಂಬಲಿಸಿ</string>
+    <string name="report_dup_btn_supported">ಬೆಂಬಲಿಸಲಾಗಿದೆ</string>
+    <string name="report_dup_btn_continue">ಹೊಸ ದೂರು ಮುಂದುವರಿಸಿ</string>
+    <string name="report_dup_similarity_format">%1$d%% ಹೋಲಿಕೆ</string>
+
+    <!-- Feed & Map -->
+    <string name="feed_title">CivicFeed</string>
+    <string name="feed_tab_latest">ಇತ್ತೀಚಿನ</string>
+    <string name="feed_tab_nearby">ಹತ್ತಿರದ</string>
+    <string name="feed_tab_trending">ಟ್ರೆಂಡಿಂಗ್</string>
+    <string name="feed_tab_most_supported">ಹೆಚ್ಚು ಬೆಂಬಲಿತ</string>
+    <string name="feed_support_action">ಬೆಂಬಲಿಸಿ</string>
+    <string name="feed_supported_action">ಬೆಂಬಲಿಸಲಾಗಿದೆ</string>
+    <string name="feed_comment_action">ಕಾಮೆಂಟ್‌ಗಳು</string>
+    <string name="feed_share_action">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="feed_report_action">ವರದಿ</string>
+    <string name="feed_filter_category">ವರ್ಗ</string>
+    <string name="feed_filter_status">ಸ್ಥಿತಿ</string>
+    <string name="feed_filter_locality">ಪ್ರದೇಶ</string>
+    <string name="map_title">ನಾಗರಿಕ ನಕ್ಷೆ ಮತ್ತು ಹೀಟ್‌ಮ್ಯಾಪ್</string>
+    <string name="map_mode_pins">ಸಮಸ್ಯೆ ಪಿನ್‌ಗಳು</string>
+    <string name="map_mode_heatmap">ಹೀಟ್‌ಮ್ಯಾಪ್</string>
+    <string name="map_filter_category_all">ವರ್ಗ: ಎಲ್ಲಾ</string>
+    <string name="map_filter_status_all">ಸ್ಥಿತಿ: ಎಲ್ಲಾ</string>
+    <string name="map_filter_clear">ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="priority_all">ಎಲ್ಲಾ ಆದ್ಯತೆಗಳು</string>
+    <string name="priority_critical">ಅತ್ಯಂತ ಗಂಭೀರ</string>
+    <string name="priority_high">ಹೆಚ್ಚು</string>
+    <string name="priority_medium">ಮಧ್ಯಮ</string>
+    <string name="priority_low">ಕಡಿಮೆ</string>
+
+    <!-- Detail, Evidence & Timeline -->
+    <string name="detail_title">ದೂರಿನ ವಿವರಗಳು</string>
+    <string name="detail_section_description">ಸಮಸ್ಯೆಯ ವಿವರಣೆ</string>
+    <string name="detail_section_photo">ಫೋಟೋ ಪುರಾವೆ</string>
+    <string name="detail_section_location">ಸ್ಥಳ ಮತ್ತು ನಿರ್ದೇಶಾಂಕಗಳು</string>
+    <string name="detail_section_admin_response">ಪೌರಾಡಳಿತ ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="detail_section_evidence">ಪರಿಹಾರ ಪುರಾವೆ</string>
+    <string name="detail_section_timeline">ಸ್ಥಿತಿ ಇತಿಹಾಸ ಟೈಮ್‌ಲೈನ್</string>
+    <string name="detail_section_unified_timeline">ಕಾಲಾನುಕ್ರಮ ಪುರಾವೆ ಮತ್ತು ಆಡಿಟ್ ಟೈಮ್‌ಲೈನ್</string>
+    <string name="detail_before_photo_label">ಮೊದಲು • ನಾಗರಿಕ ವರದಿ ಫೋಟೋ</string>
+    <string name="detail_after_photo_label">ನಂತರ • ಪರಿಹಾರ ಪುರಾವೆ</string>
+    <string name="detail_timeline_view_photo">ಪುರಾವೆ ಫೋಟೋ ನೋಡಿ</string>
+    <string name="detail_action_confirm_resolution">ಪರಿಹಾರ ದೃಢೀಕರಿಸಿ</string>
+    <string name="detail_action_dispute_resolution">ಪರಿಹಾರ ವಿರೋಧಿಸಿ</string>
+    <string name="feedback_rate_action">ಪರಿಹಾರಕ್ಕೆ ರೇಟಿಂಗ್ ನೀಡಿ</string>
+
+    <!-- Feature 11: Multilingual Switcher -->
+    <string name="profile_language_section">ಭಾಷೆ ಮತ್ತು ಪ್ರವೇಶಸಾಧ್ಯತೆ</string>
+    <string name="profile_language_button">ಆ್ಯಪ್ ಭಾಷೆ: %1$s</string>
+    <string name="language_dialog_title">ಆ್ಯಪ್ ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="language_english">English</string>
+    <string name="language_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="language_note_user_text">ಇಂಟರ್‌ಫೇಸ್ ಲೇಬಲ್‌ಗಳು ತಕ್ಷಣ ಬದಲಾಗುತ್ತವೆ. ನೀವು ಬರೆದ ದೂರಿನ ಪಠ್ಯವು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ.</string>
+
+    <!-- Feature 12: Voice Input -->
+    <string name="voice_section_label">ಧ್ವನಿ ಇನ್‌ಪುಟ್ (ಸಲ್ಲಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ)</string>
+    <string name="voice_lang_en">Voice: EN</string>
+    <string name="voice_lang_kn">ಧ್ವನಿ: ಕನ್ನಡ</string>
+    <string name="voice_btn_title">ಶೀರ್ಷಿಕೆ ಹೇಳಿ</string>
+    <string name="voice_btn_description">ವಿವರಣೆ ಹೇಳಿ</string>
+    <string name="voice_listening_status">ಕೇಳಿಸಿಕೊಳ್ಳುತ್ತಿದೆ (%1$s)… ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡಿ, ನಂತರ ಪಠ್ಯ ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="voice_stop_listening">ನಿಲ್ಲಿಸಿ</string>
+    <string name="voice_permission_denied">ಧ್ವನಿ ಇನ್‌ಪುಟ್‌ಗಾಗಿ ಮೈಕ್ರೋಫೋನ್ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ. ನೀವು ಅನುಮತಿ ನೀಡಬಹುದು ಅಥವಾ ಕೈಯಾರೆ ಟೈಪ್ ಮಾಡಬಹುದು.</string>
+    <string name="voice_transcribed_notice">ಮಾತನ್ನು ಫಾರ್ಮ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ. ಸಲ್ಲಿಸುವ ಮೊದಲು ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ತಿದ್ದುಪಡಿ ಮಾಡಿ.</string>
+    <string name="cd_voice_input">ಧ್ವನಿ ಇನ್‌ಪುಟ್</string>
+
+    <!-- Feature 13: Offline Drafts & Sync -->
+    <string name="offline_save_draft_button">ಆಫ್‌ಲೈನ್ ಡ್ರಾಫ್ಟ್ ಉಳಿಸಿ</string>
+    <string name="offline_save_for_sync_button">ನಂತರ ಸಿಂಕ್ ಮಾಡಲು ಆಫ್‌ಲೈನ್ ಉಳಿಸಿ</string>
+    <string name="offline_saved_confirmation">ಆಫ್‌ಲೈನ್ ಡ್ರಾಫ್ಟ್‌ಗಳಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ. ಇಂಟರ್ನೆಟ್ ಬಂದಾಗ ಸಿಂಕ್ ಮಾಡಿ.</string>
+    <string name="offline_drafts_title">ಆಫ್‌ಲೈನ್ ಡ್ರಾಫ್ಟ್‌ಗಳು ಮತ್ತು ಸಿಂಕ್</string>
+    <string name="offline_drafts_subtitle">ಸರ್ವರ್ ದೃಢೀಕರಿಸುವವರೆಗೆ ಸಾಧನದಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಉಳಿಸಲಾದ ದೂರುಗಳು</string>
+    <string name="offline_sync_all_button">ಬಾಕಿ ಡ್ರಾಫ್ಟ್‌ಗಳನ್ನು ಸಿಂಕ್ ಮಾಡಿ</string>
+    <string name="offline_syncing_all">ಸರ್ವರ್‌ಗೆ ಸಿಂಕ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="offline_clear_submitted">ಸಲ್ಲಿಸಿದವುಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="offline_empty_title">ಯಾವುದೇ ಆಫ್‌ಲೈನ್ ಡ್ರಾಫ್ಟ್‌ಗಳಿಲ್ಲ</string>
+    <string name="offline_empty_message">ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲದಿದ್ದಾಗ ದೂರನ್ನು ಆಫ್‌ಲೈನ್ ಉಳಿಸಿ, ಸಂಪರ್ಕ ಬಂದ ನಂತರ ಇಲ್ಲಿಂದ ಸಿಂಕ್ ಮಾಡಿ.</string>
+    <string name="offline_status_draft">ಡ್ರಾಫ್ಟ್</string>
+    <string name="offline_status_pending">ಸಿಂಕ್ ಬಾಕಿ</string>
+    <string name="offline_status_syncing">ಸಿಂಕ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="offline_status_submitted">ಸಲ್ಲಿಸಲಾಗಿದೆ</string>
+    <string name="offline_status_failed">ಸಿಂಕ್ ವಿಫಲವಾಗಿದೆ</string>
+    <string name="offline_btn_sync_now">ಈಗ ಸಿಂಕ್ ಮಾಡಿ</string>
+    <string name="offline_btn_edit">ತಿದ್ದುಪಡಿ</string>
+    <string name="offline_btn_delete">ಅಳಿಸಿ</string>
+    <string name="offline_btn_open_issue">ವಿವರ ನೋಡಿ</string>
+    <string name="dashboard_offline_banner_format">%1$d ಆಫ್‌ಲೈನ್ ಡ್ರಾಫ್ಟ್‌ಗಳು ಸಿಂಕ್ ಆಗಲು ಕಾಯುತ್ತಿವೆ</string>
+    <string name="profile_offline_drafts">ಆಫ್‌ಲೈನ್ ಡ್ರಾಫ್ಟ್‌ಗಳು ಮತ್ತು ಸಿಂಕ್</string>
+
+    <!-- Feature 15, 17, 20, 21: SLA, Transparency & Guidance -->
+    <string name="sla_section_label">SLA ಮತ್ತು ಗಡುವು ಸ್ಥಿತಿ</string>
+    <string name="memory_predictive_note">ಕೆಳಗಿನ ಪುನರಾವರ್ತಿತ ಮಾದರಿಗಳು ಹಿಂದಿನ ಪ್ರದೇಶದ ದೂರುಗಳಿಂದ ಪಡೆಯಲ್ಪಟ್ಟಿವೆ ಮತ್ತು ಸಕ್ರಿಯ ವೈಯಕ್ತಿಕ ದೂರುಗಳಿಗಿಂತ ಭಿನ್ನವಾಗಿವೆ.</string>
+    <string name="transparency_portal_title">ಸಾರ್ವಜನಿಕ ಪಾರದರ್ಶಕತೆ ಪೋರ್ಟಲ್</string>
+    <string name="transparency_portal_subtitle">ಸಾರ್ವಜನಿಕ ನಾಗರಿಕ ಕಾರ್ಯಕ್ಷಮತೆ, ಪ್ರದೇಶದ ಅಂಕಿಅಂಶ ಮತ್ತು ಇಲಾಖೆ ರೇಟಿಂಗ್‌ಗಳು</string>
+    <string name="transparency_login_cta">ಸಾರ್ವಜನಿಕ ಪಾರದರ್ಶಕತೆ ಪೋರ್ಟಲ್</string>
+    <string name="transparency_localities_section">ಸಾರ್ವಜನಿಕ ಪ್ರದೇಶದ ಸಾರಾಂಶ</string>
+    <string name="transparency_privacy_note">ಒಟ್ಟು ಸಾರ್ವಜನಿಕ ಅಂಕಿಅಂಶಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ. ನಾಗರಿಕರ ವೈಯಕ್ತಿಕ ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ಎಂದಿಗೂ ಬಹಿರಂಗಪಡಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="guidance_title">ದೂರು ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="guidance_subtitle">CivicFix ದೂರುಗಳನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ, ನಿಯೋಜಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಪರಿಹರಿಸಲಾಗುತ್ತದೆ</string>
+    <string name="guidance_profile_cta">ನಾಗರಿಕ ದೂರು ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="guidance_disclaimer_title">ಮಾಹಿತಿ ಮಾರ್ಗದರ್ಶನ ಮಾತ್ರ</string>
+    <string name="guidance_disclaimer_body">ಈ ಮಾರ್ಗದರ್ಶಿ CivicFix ನಲ್ಲಿನ ಸಾಮಾನ್ಯ ಪೌರಾಡಳಿತ ದೂರು ಪ್ರಕ್ರಿಯೆಯನ್ನು ವಿವರಿಸುತ್ತದೆ ಮತ್ತು ಇದು ಅಧಿಕೃತ ಕಾನೂನು ಸಲಹೆಯಲ್ಲ.</string>
+    <string name="guidance_workflow_section">ದೂರು ಪರಿಹಾರದ ಹಂತಗಳು</string>
+    <string name="guidance_workflow_body">1. ಬಾಕಿ ಇದೆ (Pending): GPS ಸ್ಥಳ ಮತ್ತು ಫೋಟೋದೊಂದಿಗೆ ನಾಗರಿಕರು ದೂರು ಸಲ್ಲಿಸುತ್ತಾರೆ.\n2. ಪರಿಶೀಲಿಸಲಾಗಿದೆ (Verified): ಸೂಪರ್ ಅಡ್ಮಿನ್ ದೂರನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.\n3. ನಿಯೋಜಿಸಲಾಗಿದೆ (Assigned): ಸಂಬಂಧಿತ ಪೌರಾಡಳಿತ ಇಲಾಖೆ ಮತ್ತು ಅಧಿಕಾರಿಗೆ ವಹಿಸಲಾಗುತ್ತದೆ.\n4. ಪ್ರಗತಿಯಲ್ಲಿದೆ (In Progress): ಕ್ಷೇತ್ರ ತಂಡವು ಕಾಮಗಾರಿ ಪ್ರಾರಂಭಿಸುತ್ತದೆ.\n5. ಪರಿಹರಿಸಲಾಗಿದೆ (Resolved): ಇಲಾಖೆಯು ಕಾಮಗಾರಿ ಪೂರ್ಣಗೊಂಡ ಫೋಟೋ ಪುರಾವೆಯನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ.\n6. ಮುಚ್ಚಲಾಗಿದೆ (Closed): ನಾಗರಿಕರು ಪರಿಹಾರವನ್ನು ದೃಢೀಕರಿಸುತ್ತಾರೆ ಮತ್ತು ಸೇವೆಗೆ ರೇಟಿಂಗ್ ನೀಡಬಹುದು.\n7. ವಿರೋಧಿಸಲಾಗಿದೆ / ಏರಿಕೆ (Escalated): ಅಪೂರ್ಣ ಕೆಲಸವನ್ನು ವಿರೋಧಿಸಿದರೆ ಅಥವಾ SLA ಅವಧಿ ಮೀರಿದರೆ ಸೂಪರ್ ಅಡ್ಮಿನ್ ಮೇಲ್ವಿಚಾರಣೆಗೆ ಏರಿಕೆಯಾಗುತ್ತದೆ.</string>
+    <string name="guidance_sla_section">SLA ಮತ್ತು ಏರಿಕೆ ನಿಯಮಗಳು</string>
+    <string name="guidance_sla_body">ಪ್ರತಿ ಇಲಾಖೆಗೆ ನಿಗದಿತ ಸೇವಾ ಮಟ್ಟದ ಒಪ್ಪಂದ (SLA) ಅವಧಿ ಇರುತ್ತದೆ (ಸಾಮಾನ್ಯವಾಗಿ 72 ಗಂಟೆಗಳು). ಗಡುವು ಮೀರಿದ ಅಥವಾ ವಿರೋಧಿಸಲಾದ ದೂರುಗಳನ್ನು ಆದ್ಯತೆಯ ಪರಿಶೀಲನೆಗಾಗಿ ಏರಿಕೆ ಮಾಡಲಾಗುತ್ತದೆ.</string>
+    <string name="guidance_departments_section">ಸಕ್ರಿಯ ಪೌರಾಡಳಿತ ಇಲಾಖೆಗಳು</string>
+    <string name="guidance_departments_loading">ಸಕ್ರಿಯ ಇಲಾಖೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="guidance_departments_empty">ಸರ್ವರ್‌ನಿಂದ ಯಾವುದೇ ಸಕ್ರಿಯ ಇಲಾಖೆಗಳು ಲಭ್ಯವಾಗಿಲ್ಲ.</string>
+    <string name="gov_filter_all_time">ಎಲ್ಲಾ ಅವಧಿ</string>
+    <string name="gov_filter_7d">ಕಳೆದ 7 ದಿನಗಳು</string>
+    <string name="gov_filter_30d">ಕಳೆದ 30 ದಿನಗಳು</string>
+    <string name="gov_audit_filter_action">ಕ್ರಿಯೆ ಫಿಲ್ಟರ್</string>
+    <string name="gov_audit_load_more">ಇನ್ನಷ್ಟು ಆಡಿಟ್ ದಾಖಲೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="gov_mod_mark_reviewed">ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ</string>
+
+    <!-- V3 Features 11-25 Kannada Strings -->
+    <string name="v3_translate_preview_btn">ಅನುವಾದ ಪೂರ್ವವೀಕ್ಷಣೆ</string>
+    <string name="v3_translate_preview_title">ಆಡಳಿತಾತ್ಮಕ ಅನುವಾದ ಪೂರ್ವವೀಕ್ಷಣೆ</string>
+    <string name="v3_translate_preview_loading">ಅನುವಾದ ಪೂರ್ವವೀಕ್ಷಣೆ ಸಿದ್ಧವಾಗುತ್ತಿದೆ…</string>
+    <string name="v3_jurisdiction_section_title">ವಾರ್ಡ್ / ವ್ಯಾಪ್ತಿ</string>
+    <string name="v3_jurisdiction_detecting">GPS ನಿಂದ ವಾರ್ಡ್ ಪತ್ತೆಹಚ್ಚಲಾಗುತ್ತಿದೆ…</string>
+    <string name="v3_jurisdiction_detected_format">ಪತ್ತೆಯಾದ ವಾರ್ಡ್: %1$s</string>
+    <string name="v3_jurisdiction_unconfigured">ಸರ್ವರ್‌ನಲ್ಲಿ ವಾರ್ಡ್ ಗಡಿಗಳನ್ನು ಇನ್ನೂ ಹೊಂದಿಸಲಾಗಿಲ್ಲ. ನಿಮ್ಮ GPS ಮತ್ತು ಪ್ರದೇಶವನ್ನು ಉಳಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="v3_jurisdiction_not_matched">ಸ್ಥಳವು ಹೊಂದಿಸಿದ ವಾರ್ಡ್ ಗಡಿಗಳ ಹೊರಗಿದೆ — ಕೈಯಾರೆ ಆಯ್ಕೆಮಾಡಲು ಬದಲಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="v3_jurisdiction_change_btn">ವಾರ್ಡ್ ಆಯ್ಕೆ / ಬದಲಿಸಿ</string>
+    <string name="v3_jurisdiction_dialog_title">ವಾರ್ಡ್ / ವ್ಯಾಪ್ತಿ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="v3_jurisdiction_clear">ಆಯ್ಕೆ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="v3_ai_suggested_dept_format">ಸೂಚಿಸಲಾದ ಇಲಾಖೆ: %1$s (ಸಲಹೆ ಮಾತ್ರ — ಸೂಪರ್ ಅಡ್ಮಿನ್ ನಿಯೋಜಿಸುತ್ತಾರೆ)</string>
+    <string name="v3_predictive_section_title">ಮುನ್ನೋಟ ಅಪಾಯದ ಸಲಹೆಗಳು (ಸಕ್ರಿಯ ದೂರುಗಳಲ್ಲ)</string>
+    <string name="v3_predictive_disclaimer">ಹಿಂದಿನ ದೂರುಗಳ ಮಾದರಿಗಳಿಂದ ಪಡೆದ ಅಂದಾಜುಗಳು. ಇವು ಸಲಹಾ ಮುನ್ನೋಟಗಳು ಮಾತ್ರ, ಸಕ್ರಿಯ ನಾಗರಿಕ ದೂರುಗಳಲ್ಲ.</string>
+    <string name="v3_predictive_loading">ಮುನ್ನೋಟ ಹಾಟ್‌ಸ್ಪಾಟ್‌ಗಳನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="v3_predictive_insufficient_data">ಮುನ್ನೋಟ ಅಪಾಯದ ಕ್ಲಸ್ಟರ್‌ಗಳನ್ನು ರಚಿಸಲು ಸಾಕಷ್ಟು ಐತಿಹಾಸಿಕ ಡೇಟಾ ಇಲ್ಲ.</string>
+    <string name="v3_sub_chip_subscriptions">ಚಂದಾದಾರಿಕೆಗಳು</string>
+    <string name="v3_sub_add_btn">ಚಂದಾದಾರಿಕೆ ಸೇರಿಸಿ</string>
+    <string name="v3_sub_subscribe_issue">ಅಪ್‌ಡೇಟ್ ಅನುಸರಿಸಿ</string>
+    <string name="v3_sub_subscribed_issue">ಅನುಸರಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="v3_sub_unsubscribe">ರದ್ದುಗೊಳಿಸಿ</string>
+    <string name="v3_sub_empty_title">ಯಾವುದೇ ಸಕ್ರಿಯ ಚಂದಾದಾರಿಕೆಗಳಿಲ್ಲ</string>
+    <string name="v3_sub_empty_body">ಸ್ಥಿತಿ ಮತ್ತು ಪರಿಹಾರದ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪಡೆಯಲು ದೂರು, ಪ್ರದೇಶ, ವಾರ್ಡ್ ಅಥವಾ ಇಲಾಖೆಯನ್ನು ಅನುಸರಿಸಿ.</string>
+    <string name="v3_sub_dialog_title">ನಾಗರಿಕ ಚಂದಾದಾರಿಕೆ ಸೇರಿಸಿ</string>
+    <string name="v3_sub_added_toast">ಚಂದಾದಾರಿಕೆ ಸೇರಿಸಲಾಗಿದೆ.</string>
+    <string name="v3_sub_removed_toast">ಚಂದಾದಾರಿಕೆ ತೆಗೆದುಹಾಕಲಾಗಿದೆ.</string>
+    <string name="v3_community_hub_cta">ಸಮುದಾಯ ಕೊಡುಗೆಗಳು, ಬ್ಯಾಡ್ಜ್‌ಗಳು ಮತ್ತು ಮೇಲ್ಮನವಿಗಳು</string>
+    <string name="v3_community_hub_title">ಸಮುದಾಯ ಪ್ರಭಾವ ಮತ್ತು ನಂಬಿಕೆ</string>
+    <string name="v3_community_hub_subtitle">ಕೊಡುಗೆ ಅಂಕಗಳು, ಬ್ಯಾಡ್ಜ್‌ಗಳು, ಲೀಡರ್‌ಬೋರ್ಡ್ ಮತ್ತು ಮೇಲ್ಮನವಿಗಳು</string>
+    <string name="v3_tab_my_impact">ನನ್ನ ಪ್ರಭಾವ</string>
+    <string name="v3_tab_leaderboard">ಲೀಡರ್‌ಬೋರ್ಡ್</string>
+    <string name="v3_tab_my_flags">ನನ್ನ ಫ್ಲ್ಯಾಗ್‌ಗಳು</string>
+    <string name="v3_contrib_no_admin_notice">ಕೊಡುಗೆ ಅಂಕಗಳು ಮತ್ತು ಬ್ಯಾಡ್ಜ್‌ಗಳು ನಾಗರಿಕ ಭಾಗವಹಿಸುವಿಕೆಯನ್ನು ಮಾತ್ರ ಗುರುತಿಸುತ್ತವೆ; ಯಾವುದೇ ಆಡಳಿತಾತ್ಮಕ ಅಧಿಕಾರ ನೀಡುವುದಿಲ್ಲ.</string>
+    <string name="v3_contrib_rules_header">ಅಂಕಗಳನ್ನು ಹೇಗೆ ಗಳಿಸಲಾಗುತ್ತದೆ</string>
+    <string name="v3_contrib_ledger_header">ಇತ್ತೀಚಿನ ಚಟುವಟಿಕೆ ದಾಖಲೆ</string>
+    <string name="v3_flag_appeal_btn">ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="v3_transparency_wards_section">ವಾರ್ಡ್ ಆಡಳಿತ ಕಾರ್ಯಕ್ಷಮತೆ</string>
+    <string name="v3_transparency_recent_public_section">ಇತ್ತೀಚಿನ ಸಾರ್ವಜನಿಕ ದೂರುಗಳು</string>
+    <string name="v3_guidance_live_section">ಅಧಿಕೃತ ಮಾರ್ಗದರ್ಶಿ ಲೇಖನಗಳು</string>
+    <string name="gov_tab_wards">ವಾರ್ಡ್‌ಗಳು</string>
+    <string name="gov_tab_sla">SLA ನೀತಿಗಳು</string>
+    <string name="gov_tab_fraud">ವಂಚನೆ ಪರಿಶೀಲನೆ</string>
+    <string name="gov_tab_rules_guidance">ನಿಯಮ ಮತ್ತು ಮಾರ್ಗದರ್ಶಿ</string>
+</resources>

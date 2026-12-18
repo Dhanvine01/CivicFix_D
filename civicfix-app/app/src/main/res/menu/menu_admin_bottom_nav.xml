@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_admin_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/nav_admin_dashboard" />
+    <item
+        android:id="@+id/nav_admin_complaints"
+        android:icon="@drawable/ic_assignment"
+        android:title="@string/nav_admin_complaints" />
+    <item
+        android:id="@+id/nav_admin_escalated"
+        android:icon="@drawable/ic_warning_amber"
+        android:title="@string/nav_admin_escalated" />
+    <item
+        android:id="@+id/nav_admin_governance"
+        android:icon="@drawable/ic_verified"
+        android:title="@string/nav_governance" />
+    <item
+        android:id="@+id/nav_admin_profile"
+        android:icon="@drawable/ic_admin_shield"
+        android:title="@string/nav_admin_profile" />
+</menu>

@@ -1,0 +1,38 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.pfx
+local.properties
+google-services.json
+*.sql.gz
+*.dump
+*.backup
+*.bak
+**/backups/
+# Dependencies and generated files
+node_modules/
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+*.class
+*.log
+logs/
+__pycache__/
+*.pyc
+.venv/
+# Local uploads and editors
+**/uploads/*
+!**/uploads/.gitkeep
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

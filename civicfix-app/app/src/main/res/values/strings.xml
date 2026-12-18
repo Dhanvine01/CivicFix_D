@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CivicFix</string>
+    <string name="app_tagline">Transparent Civic Issue Reporting &amp; Resolution</string>
+
+    <!-- Splash -->
+    <string name="splash_verifying_session">Verifying your session…</string>
+    <string name="splash_connection_error_title">Cannot Reach CivicFix Server</string>
+    <string name="splash_retry">Retry Connection</string>
+    <string name="splash_open_server_settings">Configure Server URL</string>
+    <string name="splash_go_to_login">Sign In Again</string>
+
+    <!-- Auth Common -->
+    <string name="label_full_name">Full Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_phone_optional">Phone Number (Optional)</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in as a citizen or municipal administrator</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_loading">Signing in…</string>
+    <string name="login_no_account">New to CivicFix?</string>
+    <string name="login_create_account">Create Citizen Account</string>
+    <string name="login_server_url_label">Server: %1$s</string>
+    <string name="cd_server_settings">Configure server URL</string>
+    <string name="cd_civicfix_logo">CivicFix logo</string>
+    <string name="cd_navigate_back">Navigate back</string>
+
+    <!-- Registration -->
+    <string name="register_title">Create Citizen Account</string>
+    <string name="register_subtitle">Report and track civic infrastructure issues in your area</string>
+    <string name="register_password_helper">Minimum 8 characters required</string>
+    <string name="register_button">Create Account</string>
+    <string name="register_loading">Creating account…</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="register_sign_in">Sign In</string>
+
+    <!-- Server Settings -->
+    <string name="server_settings_title">Server Connection</string>
+    <string name="server_settings_subtitle">Point CivicFix to your Node.js + Express backend running on your Windows laptop or local network.</string>
+    <string name="server_url_hint">Backend Base URL (e.g. http://192.0.2.10:3000/)</string>
+    <string name="server_preset_emulator">Emulator (10.0.2.2:3000)</string>
+    <string name="server_preset_lan">Enter Wi-Fi LAN address</string>
+    <string name="server_test_button">Test Connection</string>
+    <string name="server_testing">Testing /api/health…</string>
+    <string name="server_save_button">Save Server URL</string>
+    <string name="server_saved_message">Server URL updated to %1$s</string>
+    <string name="server_health_ok">Connected! API is healthy and PostgreSQL is online.</string>
+    <string name="server_health_db_down">API responded, but PostgreSQL database is disconnected.</string>
+    <string name="server_tips_title">Windows Laptop Wi-Fi Checklist</string>
+    <string name="server_tips_body">1. Connect your laptop and phone to the same Wi-Fi network.\n2. Run ipconfig on Windows and use your Wireless LAN IPv4 address.\n3. Ensure the backend is running on port 3000 and Windows Firewall allows inbound TCP port 3000.</string>
+
+    <!-- Validation & Errors -->
+    <string name="error_name_required">Full name must be between 2 and 120 characters.</string>
+    <string name="error_email_invalid">Please enter a valid email address.</string>
+    <string name="error_phone_invalid">Phone number must be 7–20 digits (digits, +, -, spaces, parentheses).</string>
+    <string name="error_password_min">Password must be at least 8 characters.</string>
+    <string name="error_password_required">Password is required.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="error_url_invalid">Enter a valid http:// or https:// server URL including host and port.</string>
+    <string name="error_session_expired">Your session has expired. Please sign in again.</string>
+    <string name="error_network_unreachable">Unable to reach server at %1$s. Check your Wi-Fi connection and Server URL.</string>
+    <string name="error_unexpected">Something went wrong. Please try again.</string>
+
+    <!-- Phase 3 Role Shells -->
+    <string name="citizen_portal_title">Citizen Portal</string>
+    <string name="admin_portal_title">Administrator Portal</string>
+    <string name="welcome_user_format">Signed in as %1$s</string>
+    <string name="role_badge_citizen">CITIZEN</string>
+    <string name="role_badge_admin">ADMINISTRATOR</string>
+    <string name="phase3_citizen_ready">Authentication verified. Citizen Dashboard, Issue Reporting, Complaints, Notifications, and Profile will be implemented in Phases 4–7.</string>
+    <string name="phase3_admin_ready">Administrator authentication verified. Admin Dashboard, Complaint Management, and Escalations will be implemented in Phases 8–9.</string>
+    <string name="action_logout">Sign Out</string>
+    <string name="logout_confirm_title">Sign Out</string>
+    <string name="logout_confirm_message">Are you sure you want to sign out of CivicFix?</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Citizen Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_my_complaints">Complaints</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Citizen Dashboard -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="dashboard_subtitle">Track your civic reports and help improve your neighborhood</string>
+    <string name="cd_open_notifications">Open notifications</string>
+    <string name="dashboard_report_cta_title">Report a Civic Issue</string>
+    <string name="dashboard_report_cta_subtitle">Capture a photo, lock GPS coordinates, and submit directly to authorities</string>
+    <string name="dashboard_overview_section">YOUR COMPLAINTS OVERVIEW</string>
+    <string name="stat_total">Total</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_in_progress">In Progress</string>
+    <string name="stat_resolved">Resolved</string>
+    <string name="stat_rejected">Rejected</string>
+    <string name="stat_escalated">Escalated</string>
+    <string name="dashboard_recent_section">RECENT COMPLAINTS</string>
+    <string name="dashboard_view_all">View All</string>
+    <string name="dashboard_empty_title">No Complaints Reported Yet</string>
+    <string name="dashboard_empty_message">Spot a pothole, broken streetlight, or overflowing bin? Report your first civic issue to get started.</string>
+    <string name="dashboard_empty_cta">Report Your First Issue</string>
+    <string name="dashboard_error_title">Could Not Load Dashboard</string>
+    <string name="action_retry">Retry</string>
+    <string name="cd_complaint_photo">Complaint photograph</string>
+    <string name="category_uncategorized">Civic Issue</string>
+
+    <!-- Phase 4 Upcoming Screen Notices -->
+    <string name="phase5_report_coming">Report an Issue (Camera, Photo Picker &amp; GPS) will be implemented in Phase 5.</string>
+    <string name="phase6_complaints_placeholder">Full My Complaints filtering, pagination, and Complaint Details will be implemented in Phase 6.</string>
+    <string name="phase6_detail_coming">Complaint Details &amp; Status Timeline (%1$s) will be implemented in Phase 6.</string>
+    <string name="phase7_notifications_placeholder">Full Notifications feed and Mark as Read controls will be implemented in Phase 7.</string>
+    <string name="phase7_profile_subtitle">Edit Profile &amp; Change Password will be expanded in Phase 7.</string>
+
+    <!-- Additional Phase 4 Labels -->
+    <string name="dashboard_loading">Loading your complaints…</string>
+    <string name="filter_selected_format">Selected Filter: %1$s</string>
+    <string name="profile_title">My Profile</string>
+    <string name="profile_account_section">ACCOUNT DETAILS</string>
+    <string name="profile_server_section">BACKEND CONNECTION</string>
+    <string name="profile_phone_not_set">Not provided</string>
+    <string name="profile_configure_server">Configure Server URL</string>
+    <string name="my_complaints_title">My Complaints</string>
+    <string name="notifications_title">Notifications</string>
+
+    <!-- Phase 5: Report a Civic Issue -->
+    <string name="report_title">Report a Civic Issue</string>
+    <string name="report_subtitle">Provide accurate details and GPS coordinates for faster resolution</string>
+    <string name="report_step_category">1. SELECT CATEGORY *</string>
+    <string name="report_step_details">2. ISSUE DETAILS *</string>
+    <string name="report_step_photo">3. PHOTO EVIDENCE (OPTIONAL)</string>
+    <string name="report_step_location">4. GPS LOCATION &amp; ADDRESS *</string>
+
+    <string name="report_loading_categories">Loading civic categories…</string>
+    <string name="report_categories_error">Could not load categories. Check your connection and retry.</string>
+    <string name="report_title_hint">Issue Title (e.g., Deep pothole on Main Road)</string>
+    <string name="report_title_helper">5–200 characters</string>
+    <string name="report_description_hint">Describe the issue, severity, and nearby landmarks…</string>
+    <string name="report_description_helper">10–5000 characters</string>
+
+    <string name="report_photo_empty_title">Add a clear photo of the issue</string>
+    <string name="report_photo_empty_subtitle">Images are automatically compressed below 5 MB (JPEG) while keeping details sharp.</string>
+    <string name="report_btn_camera">Take Photo</string>
+    <string name="report_btn_retake_photo">Retake Photo (Camera)</string>
+    <string name="report_btn_gallery">Choose from Gallery</string>
+    <string name="report_btn_replace_photo">Change Photo</string>
+    <string name="report_btn_remove_photo">Remove</string>
+    <string name="report_photo_compressing">Optimizing image for upload…</string>
+    <string name="report_photo_ready_format">JPEG • %1$s (Ready for upload)</string>
+    <string name="report_camera_permission_denied">Camera permission is needed to take a new photo. You can grant permission or pick an existing photo from your gallery.</string>
+    <string name="report_camera_unavailable">Camera could not be launched on this device. Try choosing a photo from your gallery instead.</string>
+    <string name="report_photo_empty_capture">Camera did not return a valid photo. Please try again or choose one from your gallery.</string>
+    <string name="report_photo_gallery_unavailable">No gallery or file picker was found on this device. Try taking a photo with the camera instead.</string>
+    <string name="cd_selected_photo">Selected issue photograph preview</string>
+
+    <string name="report_gps_idle_title">GPS Location Not Captured Yet</string>
+    <string name="report_gps_idle_subtitle">Tap below to capture your live GPS coordinates. Valid coordinates are required before submitting.</string>
+    <string name="report_gps_capturing">Acquiring accurate GPS fix…</string>
+    <string name="report_gps_locked_title">GPS Coordinates Locked</string>
+    <string name="report_gps_coords_format">Lat: %1$.6f, Lng: %2$.6f</string>
+    <string name="report_gps_accuracy_format">Accuracy: ±%1$d m</string>
+    <string name="report_gps_map_source">Selected on Map</string>
+    <string name="report_btn_capture_gps">Capture Current GPS</string>
+    <string name="report_btn_refresh_gps">Refresh GPS</string>
+    <string name="report_btn_pick_map">Adjust on Map</string>
+    <string name="report_btn_preview_maps">Preview in Maps</string>
+    <string name="report_btn_grant_permission">Grant Permission</string>
+    <string name="report_btn_open_settings">Open Settings</string>
+    <string name="report_btn_enable_location">Enable Location</string>
+
+    <string name="report_gps_permission_title">Location Permission Required</string>
+    <string name="report_gps_permission_rationale">CivicFix requires your real GPS location to route complaints to the right municipal authority. Submission is disabled until valid coordinates are captured.</string>
+    <string name="report_gps_permission_permanent">Location permission was permanently denied. Open App Settings, allow Location access, and return to capture GPS.</string>
+    <string name="report_gps_disabled_title">Device Location (GPS) Is Turned Off</string>
+    <string name="report_gps_disabled_message">Turn on Location Services on your phone so CivicFix can capture accurate GPS coordinates. Submission cannot proceed without a real location.</string>
+    <string name="report_gps_error_title">Could Not Capture GPS Fix</string>
+    <string name="report_gps_error_no_fix">Unable to obtain valid GPS coordinates. Move to an area with clearer sky or Wi-Fi signal and tap Retry. Fabricated or default coordinates are never submitted.</string>
+    <string name="report_address_hint">Street Address or Landmark</string>
+    <string name="report_address_helper">Auto-detected when available — edit to add clear landmarks (3–500 chars)</string>
+    <string name="report_address_detected_note">Address auto-detected from GPS. You may edit it below.</string>
+
+    <string name="report_submit_button">Submit Complaint</string>
+    <string name="report_submitting">Submitting complaint…</string>
+
+    <!-- Phase 5 Validation Errors -->
+    <string name="error_category_required">Please select an issue category.</string>
+    <string name="error_issue_title_invalid">Title must be between 5 and 200 characters.</string>
+    <string name="error_issue_description_invalid">Description must be between 10 and 5000 characters.</string>
+    <string name="error_gps_required">Valid GPS coordinates are required before submitting. Please capture your current GPS location first.</string>
+    <string name="error_address_invalid">Address or location description must be between 3 and 500 characters.</string>
+    <string name="error_photo_processing">Could not process the selected image. Please choose another JPEG, PNG, or WebP photo.</string>
+
+    <!-- Phase 5 Success Screen -->
+    <string name="report_success_title">Complaint Submitted!</string>
+    <string name="report_success_subtitle">Your civic report has been registered and routed for municipal review.</string>
+    <string name="report_success_ref_label">COMPLAINT REFERENCE NUMBER</string>
+    <string name="report_success_view_details">View Complaint Details</string>
+    <string name="report_success_back_dashboard">Back to Dashboard</string>
+    <string name="report_success_report_another">Report Another Issue</string>
+
+    <!-- Optional Map Picker -->
+    <string name="map_picker_title">Adjust Issue Location</string>
+    <string name="map_picker_hint">Drag the map or tap anywhere to place the pin accurately</string>
+    <string name="map_picker_confirm">Confirm Selected Location</string>
+
+    <!-- Phase 6: My Complaints & Complaint Details -->
+    <string name="complaints_search_hint">Search by reference, title, or address…</string>
+    <string name="filter_all">All</string>
+    <string name="complaints_count_format">Showing %1$d of %2$d complaints</string>
+    <string name="complaints_loading">Loading complaints…</string>
+    <string name="complaints_loading_more">Loading more complaints…</string>
+    <string name="complaints_load_more">Load More</string>
+    <string name="complaints_empty_title">No Complaints Found</string>
+    <string name="complaints_empty_all_message">You have not submitted any civic complaints yet. Report an issue from the Home tab to get started.</string>
+    <string name="complaints_empty_filtered_message">No complaints match your current filter or search query.</string>
+    <string name="complaints_clear_filters">Clear Filters</string>
+    <string name="complaints_error_title">Could Not Load Complaints</string>
+
+    <string name="detail_title">Complaint Details</string>
+    <string name="detail_loading">Loading complaint details…</string>
+    <string name="detail_error_title">Could Not Load Complaint</string>
+    <string name="detail_section_description">ISSUE DESCRIPTION</string>
+    <string name="detail_section_photo">PHOTO EVIDENCE</string>
+    <string name="detail_no_photo">No photograph was attached to this complaint.</string>
+    <string name="detail_photo_unavailable">Photo could not be loaded right now.</string>
+    <string name="detail_section_location">LOCATION &amp; COORDINATES</string>
+    <string name="detail_section_admin_response">MUNICIPAL RESPONSE</string>
+    <string name="detail_assigned_department">Assigned Department</string>
+    <string name="detail_department_unassigned">Not yet assigned</string>
+    <string name="detail_admin_remarks">Administrator Remarks</string>
+    <string name="detail_no_remarks">No administrative remarks recorded yet.</string>
+    <string name="detail_submitted_on">Submitted: %1$s</string>
+    <string name="detail_resolved_on">Resolved: %1$s</string>
+    <string name="detail_section_timeline">STATUS HISTORY TIMELINE</string>
+    <string name="detail_timeline_empty">No status history entries recorded yet.</string>
+    <string name="detail_section_actions">COMPLAINT ACTIONS</string>
+    <string name="detail_action_edit">Edit Complaint</string>
+    <string name="detail_action_delete">Delete Complaint</string>
+    <string name="detail_action_reopen">Reopen Complaint</string>
+    <string name="detail_edit_dialog_title">Edit Pending Complaint</string>
+    <string name="detail_save_changes">Save Changes</string>
+    <string name="detail_updated_success">Complaint updated successfully.</string>
+    <string name="detail_delete_confirm_title">Delete Pending Complaint?</string>
+    <string name="detail_delete_confirm_message">This will permanently remove complaint %1$s. Only Pending complaints can be deleted.</string>
+    <string name="detail_deleted_success">Complaint deleted successfully.</string>
+    <string name="detail_reopen_dialog_title">Reopen Resolved Complaint</string>
+    <string name="detail_reopen_dialog_message">Explain why this issue persists so municipal authorities can review it again.</string>
+    <string name="detail_reopen_remarks_hint">Reason for reopening (optional)</string>
+    <string name="detail_reopen_confirm">Reopen Issue</string>
+    <string name="detail_reopened_success">Complaint reopened and returned to Pending status.</string>
+    <string name="timeline_by_format">By %1$s (%2$s)</string>
+    <string name="timeline_transition_format">%1$s → %2$s</string>
+
+    <!-- Phase 7: Notifications & Profile -->
+    <string name="notifications_filter_all">All</string>
+    <string name="notifications_filter_unread">Unread</string>
+    <string name="notifications_mark_all_read">Mark All Read</string>
+    <string name="notifications_loading">Loading notifications…</string>
+    <string name="notifications_empty_title">All Caught Up</string>
+    <string name="notifications_empty_message">Status updates, escalations, and administrative remarks on your complaints will appear here.</string>
+    <string name="notifications_empty_unread_message">You have no unread notifications.</string>
+    <string name="notifications_error_title">Could Not Load Notifications</string>
+    <string name="notifications_marked_all_read">All notifications marked as read.</string>
+    <string name="notifications_unread_count_format">%1$d unread</string>
+
+    <string name="profile_member_since">Member Since</string>
+    <string name="profile_account_status">Account Status</string>
+    <string name="profile_status_active">Active</string>
+    <string name="profile_edit_button">Edit Profile</string>
+    <string name="profile_change_password_button">Change Password</string>
+    <string name="profile_edit_dialog_title">Edit Profile</string>
+    <string name="profile_updated_success">Profile updated successfully.</string>
+    <string name="profile_password_dialog_title">Change Password</string>
+    <string name="profile_current_password_hint">Current Password</string>
+    <string name="profile_new_password_hint">New Password (min 8 chars)</string>
+    <string name="profile_confirm_new_password_hint">Confirm New Password</string>
+    <string name="profile_password_updated_success">Password changed successfully.</string>
+    <string name="profile_update_password_action">Update Password</string>
+    <string name="error_current_password_required">Current password is required.</string>
+
+    <!-- Phase 8: Admin Shell & Dashboard -->
+    <string name="nav_admin_dashboard">Dashboard</string>
+    <string name="nav_admin_complaints">Complaints</string>
+    <string name="nav_admin_escalated">Escalated</string>
+    <string name="nav_admin_profile">Profile</string>
+
+    <string name="admin_dashboard_title">Admin Control Center</string>
+    <string name="admin_dashboard_subtitle">Monitor municipal complaints, SLA compliance, and escalations</string>
+    <string name="admin_loading_dashboard">Loading municipal dashboard…</string>
+    <string name="admin_error_dashboard">Could Not Load Admin Dashboard</string>
+    <string name="admin_section_overview">MUNICIPAL OVERVIEW</string>
+    <string name="admin_stat_overdue">Overdue (&gt;%1$dh)</string>
+    <string name="admin_stat_overdue_short">Overdue</string>
+    <string name="admin_section_categories">COMPLAINTS BY CATEGORY</string>
+    <string name="admin_category_row_detail">%1$d total • %2$d pending • %3$d resolved</string>
+    <string name="admin_section_overdue_alerts">OVERDUE SLA ALERTS</string>
+    <string name="admin_section_recent_submitted">RECENTLY SUBMITTED</string>
+    <string name="admin_section_recent_resolved">RECENTLY RESOLVED</string>
+    <string name="admin_empty_complaints">No complaints recorded in the system yet.</string>
+    <string name="admin_unauthorized_error">Administrator privileges are required to access this portal.</string>
+
+    <!-- Phase 9: Admin Complaint Management & Escalations -->
+    <string name="admin_all_complaints_title">All Complaints</string>
+    <string name="admin_all_complaints_subtitle">Filter, inspect, and update citizen complaints</string>
+    <string name="admin_filter_category_all">All Categories</string>
+    <string name="admin_citizen_by_format">Citizen: %1$s</string>
+    <string name="admin_overdue_badge_format">Overdue by %1$.1fh</string>
+    <string name="admin_escalation_level_format">Escalation Level %1$d</string>
+
+    <string name="admin_detail_title">Manage Complaint</string>
+    <string name="admin_section_citizen_info">REPORTED BY CITIZEN</string>
+    <string name="admin_citizen_call">Call Citizen</string>
+    <string name="admin_citizen_email">Email Citizen</string>
+    <string name="admin_section_status_management">ADMINISTRATIVE STATUS UPDATE</string>
+    <string name="admin_select_next_status">Select Next Allowed Status</string>
+    <string name="admin_department_hint">Assigned Department (Optional)</string>
+    <string name="admin_remarks_hint">Administrative Remarks (Optional)</string>
+    <string name="admin_update_status_button">Update Complaint Status</string>
+    <string name="admin_updating_status">Updating status…</string>
+    <string name="admin_terminal_status_note">Complaints in \"%1$s\" status have no administrative transitions available under backend workflow rules.</string>
+    <string name="admin_select_status_error">Please select a valid next status before updating.</string>
+    <string name="admin_status_confirm_title">Confirm Status Update</string>
+    <string name="admin_status_confirm_message">Change complaint %1$s from \"%2$s\" to \"%3$s\"? The citizen will be notified automatically.</string>
+    <string name="admin_status_confirm_action">Confirm Update</string>
+    <string name="admin_status_updated_success">Status updated to %1$s.</string>
+    <string name="admin_section_escalation_logs">ESCALATION LOGS</string>
+    <string name="admin_escalation_logs_empty">No escalation events recorded for this complaint.</string>
+
+    <string name="admin_escalated_title">Escalated &amp; Overdue</string>
+    <string name="admin_escalated_subtitle">SLA breaches (%1$dh threshold) and escalated complaints</string>
+    <string name="admin_tab_escalated">Escalated</string>
+    <string name="admin_tab_overdue">Overdue</string>
+    <string name="admin_escalated_empty_title">No Escalated Complaints</string>
+    <string name="admin_escalated_empty_message">Great news — there are currently no escalated complaints requiring urgent intervention.</string>
+    <string name="admin_overdue_empty_title">No Overdue Complaints</string>
+    <string name="admin_overdue_empty_message">All active complaints are currently within the configured municipal SLA threshold.</string>
+    <string name="admin_profile_title">Admin Profile</string>
+
+    <!-- V2.1 Three-Level RBAC & Advanced CivicFix Features -->
+    <string name="role_badge_super_admin">SUPER ADMIN</string>
+    <string name="role_badge_department_admin">DEPT ADMIN</string>
+    <string name="error_legacy_admin_quarantined">Legacy administrator accounts must be migrated to Super Admin or Department Admin before signing in.</string>
+    <string name="error_account_revoked_default">Your account or department access is no longer active. Please contact a Super Administrator.</string>
+
+    <!-- 8-Status Workflow & Priority Labels -->
+    <string name="stat_verified">Verified</string>
+    <string name="stat_assigned">Assigned</string>
+    <string name="stat_closed">Closed</string>
+    <string name="stat_unassigned">Unassigned</string>
+    <string name="priority_all">All Priorities</string>
+    <string name="priority_critical">Critical</string>
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+
+    <!-- Updated Citizen & Admin Bottom Nav -->
+    <string name="nav_feed">Feed</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_governance">Governance</string>
+    <string name="nav_dept_dashboard">Home</string>
+    <string name="nav_dept_issues">Assigned</string>
+    <string name="nav_dept_analytics">Analytics</string>
+    <string name="nav_dept_profile">Profile</string>
+
+    <!-- Feature 1: AI Issue Detection (Report Issue) -->
+    <string name="report_locality_hint">Locality / Neighborhood / Ward (Optional)</string>
+    <string name="report_locality_helper">Helps group recurring civic issues in CivicMemory</string>
+    <string name="report_public_switch">Show on public CivicFeed &amp; Civic Map</string>
+    <string name="report_ai_title">AI Photo Detection</string>
+    <string name="report_ai_subtitle">Let CivicFix AI analyze your photo to suggest a category and severity.</string>
+    <string name="report_ai_btn_analyze">Analyze Photo with AI</string>
+    <string name="report_ai_analyzing">Analyzing photo with CivicFix AI…</string>
+    <string name="report_ai_btn_accept">Accept Suggestion</string>
+    <string name="report_ai_btn_dismiss">Dismiss</string>
+    <string name="report_ai_unavailable">AI analysis is currently unavailable on the server. Please select the issue category manually.</string>
+    <string name="report_ai_accepted">AI suggestion applied to category.</string>
+
+    <!-- Feature 2: Duplicate Issue Detection -->
+    <string name="report_dup_title">Similar Nearby Issues Found</string>
+    <string name="report_dup_subtitle">Review existing complaints nearby. You can support an existing issue instead of filing a duplicate, or continue submitting your own report.</string>
+    <string name="report_dup_btn_check">Check for Nearby Duplicates</string>
+    <string name="report_dup_checking">Checking nearby complaints…</string>
+    <string name="report_dup_none">No duplicate complaints detected nearby.</string>
+    <string name="report_dup_btn_support">Support Existing</string>
+    <string name="report_dup_btn_supported">Supported</string>
+    <string name="report_dup_btn_continue">Continue New Report</string>
+
+    <!-- Feature 3: CivicFeed & Sharing -->
+    <string name="feed_title">CivicFeed</string>
+    <string name="feed_subtitle">Community-reported civic issues, support &amp; discussion</string>
+    <string name="feed_tab_latest">Latest</string>
+    <string name="feed_tab_nearby">Nearby</string>
+    <string name="feed_tab_trending">Trending</string>
+    <string name="feed_tab_most_supported">Most Supported</string>
+    <string name="feed_empty_title">No Public Issues Found</string>
+    <string name="feed_empty_message">No public civic complaints match your selected feed filter yet.</string>
+    <string name="feed_support_action">Support</string>
+    <string name="feed_supported_action">Supported</string>
+    <string name="feed_comment_action">Comments</string>
+    <string name="feed_share_action">Share</string>
+    <string name="feed_report_action">Report</string>
+    <string name="feed_detail_title">Community Issue</string>
+    <string name="feed_comments_section">COMMUNITY COMMENTS</string>
+    <string name="feed_comment_hint">Add a constructive community comment…</string>
+    <string name="feed_comment_post">Post</string>
+    <string name="feed_comments_empty">No comments yet. Start the discussion.</string>
+    <string name="feed_report_dialog_title">Report Content</string>
+    <string name="feed_report_reason_hint">Describe why this content should be reviewed…</string>
+    <string name="feed_report_submitted">Report submitted for Super Admin moderation.</string>
+    <string name="feed_share_chooser_title">Share CivicFix Issue</string>
+    <string name="feed_filter_category">Category</string>
+    <string name="feed_filter_status">Status</string>
+    <string name="feed_filter_locality">Locality</string>
+    <string name="feed_filter_all_categories">All Categories</string>
+    <string name="feed_filter_all_statuses">All Statuses</string>
+    <string name="feed_filter_all_localities">All Localities</string>
+    <string name="feed_filter_locality_dialog_title">Filter by Locality</string>
+    <string name="feed_filter_locality_hint">Enter locality, ward, or neighborhood</string>
+    <string name="feed_filter_apply">Apply</string>
+    <string name="feed_open_shared_link">Open Shared Link</string>
+    <string name="feed_shared_link_dialog_title">Open Shared Complaint</string>
+    <string name="feed_shared_link_hint">Paste a CivicFix share link or token</string>
+    <string name="feed_shared_link_open">Open Complaint</string>
+    <string name="feed_shared_link_invalid">Enter a valid CivicFix share link or token.</string>
+    <string name="shared_issue_loading">Opening shared complaint…</string>
+    <string name="shared_issue_error_title">Could Not Open Shared Complaint</string>
+    <string name="shared_issue_back_home">Back to CivicFix</string>
+
+    <!-- Feature 4 & 5: Interactive Civic Map & Heatmap -->
+    <string name="map_title">Civic Map &amp; Heatmap</string>
+    <string name="map_subtitle">Live civic issue pins and density hotspots</string>
+    <string name="map_mode_pins">Issue Pins</string>
+    <string name="map_mode_heatmap">Heatmap</string>
+    <string name="map_unconfigured_banner">OpenStreetMap tile server URL is invalid. Showing live backend pins &amp; density hotspots in list view.</string>
+    <string name="map_empty_pins">No mapped issues found for these filters.</string>
+    <string name="map_open_external">Open in OSM</string>
+    <string name="map_view_issue">View Issue</string>
+    <string name="map_osm_attribution">© OpenStreetMap contributors</string>
+    <string name="map_error_offline">No internet connection. Map tiles require network access; showing live/cached backend coordinates below.</string>
+    <string name="map_error_sdk_init">Unable to initialize MapLibre renderer. Showing backend coordinates below.</string>
+    <string name="map_error_tiles_load">Map tiles are taking longer than expected to load. Showing backend coordinates and heatmap metrics below.</string>
+    <string name="map_picker_error_tiles">Map tiles could not be loaded. Check network connection or adjust pin manually.</string>
+    <string name="map_layer_wards">Wards</string>
+    <string name="map_layer_predictive">Risk Forecast</string>
+    <string name="map_filter_ward_all">Ward: All</string>
+    <string name="map_filter_timeframe_all">Time: All</string>
+
+    <!-- Feature 8: Resolution Verification & Evidence -->
+    <string name="detail_section_evidence">RESOLUTION EVIDENCE</string>
+    <string name="detail_no_evidence">No resolution evidence uploaded yet.</string>
+    <string name="detail_action_confirm_resolution">Confirm Resolution</string>
+    <string name="detail_action_dispute_resolution">Dispute Resolution</string>
+    <string name="detail_confirm_dialog_title">Confirm Resolution?</string>
+    <string name="detail_confirm_dialog_message">Confirming marks this complaint as Closed. You can also submit feedback on the service.</string>
+    <string name="detail_confirm_notes_hint">Optional confirmation note</string>
+    <string name="detail_confirmed_success">Resolution confirmed! Complaint is now Closed.</string>
+    <string name="detail_dispute_dialog_title">Dispute Resolution</string>
+    <string name="detail_dispute_dialog_message">Explain why the issue is not properly resolved. This escalates the complaint to a Super Administrator.</string>
+    <string name="detail_dispute_reason_hint">Mandatory reason (min 5 characters)</string>
+    <string name="detail_disputed_success">Resolution disputed and escalated for Super Admin review.</string>
+    <string name="detail_view_locality_memory">View Locality History</string>
+    <string name="detail_rejection_reason">Rejection Reason</string>
+
+    <!-- Feature 9: CivicMemory -->
+    <string name="memory_title">CivicMemory</string>
+    <string name="memory_subtitle">Locality complaint history, trends &amp; recurring hotspots</string>
+    <string name="memory_search_hint">Search locality or ward…</string>
+    <string name="memory_section_localities">LOCALITIES</string>
+    <string name="memory_section_recurring">RECURRING ISSUE CLUSTERS</string>
+    <string name="memory_section_detail">LOCALITY INSIGHTS</string>
+    <string name="memory_empty">No locality memory records found yet.</string>
+
+    <!-- Feature 10: Citizen Feedback & Public Accountability -->
+    <string name="accountability_title">Public Accountability</string>
+    <string name="accountability_subtitle">Transparent municipal performance &amp; citizen satisfaction</string>
+    <string name="feedback_rate_action">Rate Resolution</string>
+    <string name="feedback_dialog_title">Rate Issue Resolution</string>
+    <string name="feedback_resolution_rating">Resolution Quality (1–5)</string>
+    <string name="feedback_service_rating">Department Service (1–5)</string>
+    <string name="feedback_comment_hint">Share feedback about the work completed (optional)</string>
+    <string name="feedback_public_switch">Allow public display of my comment</string>
+    <string name="feedback_submitted_success">Thank you! Your feedback has been recorded.</string>
+    <string name="profile_civic_memory">CivicMemory Locality History</string>
+    <string name="profile_accountability">Public Accountability &amp; My Feedback</string>
+    <string name="profile_notifications">Notifications &amp; Alerts</string>
+
+    <!-- Department Admin Portal (V2.1) -->
+    <string name="dept_portal_title">Department Portal</string>
+    <string name="dept_dashboard_subtitle">Manage issues assigned to your department</string>
+    <string name="dept_issues_title">Department Issues</string>
+    <string name="dept_analytics_title">Department Analytics &amp; Audit</string>
+    <string name="dept_detail_title">Department Issue</string>
+    <string name="dept_action_start_work">Start Work</string>
+    <string name="dept_action_resolve">Upload Proof &amp; Resolve</string>
+    <string name="dept_action_escalate">Escalate to Super Admin</string>
+    <string name="dept_start_confirm_title">Start Work on Issue?</string>
+    <string name="dept_start_confirm_message">This changes the complaint status from Assigned to In Progress.</string>
+    <string name="dept_started_success">Issue moved to In Progress.</string>
+    <string name="dept_resolve_dialog_title">Resolve with Photo Proof</string>
+    <string name="dept_resolve_notes_hint">Resolution notes (optional)</string>
+    <string name="dept_resolved_success">Resolution proof uploaded and complaint marked Resolved.</string>
+    <string name="dept_escalate_dialog_title">Escalate to Super Admin</string>
+    <string name="dept_escalate_reason_hint">Mandatory escalation reason (min 5 characters)</string>
+    <string name="dept_escalated_success">Complaint escalated to Super Admin.</string>
+    <string name="dept_audit_section">DEPARTMENT AUDIT LOGS</string>
+
+    <!-- Super Admin Governance Portal (V2.1) -->
+    <string name="super_admin_dashboard_title">Super Admin Control Center</string>
+    <string name="super_admin_dashboard_subtitle">Global verification, department routing, moderation &amp; audit integrity</string>
+    <string name="super_admin_tab_all">All Registry</string>
+    <string name="super_admin_tab_unassigned">Unassigned Queue</string>
+    <string name="super_admin_action_verify">Verify Complaint</string>
+    <string name="super_admin_action_reject">Reject Complaint</string>
+    <string name="super_admin_action_assign">Assign Department &amp; Admin</string>
+    <string name="super_admin_action_reassign">Reassign Department</string>
+    <string name="super_admin_action_evidence">Upload Evidence Photo</string>
+    <string name="super_admin_action_priority">Adjust Priority Factors</string>
+    <string name="super_admin_governance_title">Global Governance</string>
+    <string name="super_admin_governance_subtitle">Leaderboard, departments, admins, moderation &amp; tamper-evident audit logs</string>
+    <string name="gov_tab_leaderboard">Leaderboard</string>
+    <string name="gov_tab_departments">Departments</string>
+    <string name="gov_tab_admins">Dept Admins</string>
+    <string name="gov_tab_moderation">Moderation</string>
+    <string name="gov_tab_audit">Audit Logs</string>
+    <string name="gov_verify_chain">Verify SHA-256 Chain</string>
+    <string name="gov_verify_audit_chain">Verify SHA-256 Audit Chain</string>
+    <string name="gov_tab_dept_admins">Dept Admins</string>
+    <string name="gov_create_department">New Department</string>
+    <string name="gov_create_dept_admin">New Dept Admin</string>
+    <string name="super_admin_unassigned_queue">Unassigned</string>
+    <string name="super_admin_section_governance">SUPER ADMIN GOVERNANCE ACTIONS</string>
+    <string name="super_admin_section_assignments">ASSIGNMENT HISTORY</string>
+    <string name="status_verified">Verified</string>
+    <string name="status_assigned">Assigned</string>
+    <string name="status_closed">Closed</string>
+    <string name="action_save">Save</string>
+
+    <!-- Feature 1 & 2 Polish: AI Low Confidence & Duplicate Similarity -->
+    <string name="report_ai_low_confidence_warning">Low AI confidence (%1$d%%). Please review and confirm or choose the category manually.</string>
+    <string name="report_ai_btn_correct">Pick Different Category</string>
+    <string name="report_ai_non_civic_title">Non-Civic Image Detected</string>
+    <string name="report_ai_non_civic_default_warning">This photograph does not appear to show a civic issue. Please upload relevant evidence.</string>
+    <string name="report_ai_non_civic_submit_blocked">Replace or remove the non-civic photo before submitting your complaint.</string>
+    <string name="report_ai_btn_change_photo">Change Photo</string>
+    <string name="report_ai_btn_remove_photo">Remove Photo</string>
+    <string name="admin_photo_privacy_protected">Privacy Protection Active: Faces &amp; vehicle plates are automatically blurred on public and citizen views (%1$d face(s), %2$d plate(s) redacted).</string>
+    <string name="admin_photo_view_original">View Unblurred Original (Admin)</string>
+    <string name="admin_photo_view_protected">View Privacy-Protected Photo</string>
+    <string name="report_dup_similarity_format">%1$d%% match</string>
+
+    <!-- Feature 4 & 5: Map Category & Status Filters -->
+    <string name="map_filter_category_all">Category: All</string>
+    <string name="map_filter_status_all">Status: All</string>
+    <string name="map_filter_clear">Clear Filters</string>
+
+    <!-- Feature 8 & 22: Before/After & Chronological Evidence Timeline -->
+    <string name="detail_before_photo_label">BEFORE • CITIZEN REPORT PHOTO</string>
+    <string name="detail_after_photo_label">AFTER • RESOLUTION PROOF</string>
+    <string name="detail_section_unified_timeline">CHRONOLOGICAL EVIDENCE &amp; AUDIT TIMELINE</string>
+    <string name="detail_timeline_view_photo">View Proof Photo</string>
+
+    <!-- Feature 11: Multilingual Support (English & Kannada) -->
+    <string name="profile_language_section">LANGUAGE &amp; ACCESSIBILITY</string>
+    <string name="profile_language_button">App Language: %1$s</string>
+    <string name="language_dialog_title">Choose App Language</string>
+    <string name="language_english">English</string>
+    <string name="language_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="language_note_user_text">Interface labels switch immediately. Complaint text you type is preserved exactly as entered.</string>
+
+    <!-- Feature 12: Voice-Based Complaints -->
+    <string name="voice_section_label">Voice Input (Edit before submitting)</string>
+    <string name="voice_lang_en">Voice: EN</string>
+    <string name="voice_lang_kn">ಧ್ವನಿ: ಕನ್ನಡ</string>
+    <string name="voice_btn_title">Speak Title</string>
+    <string name="voice_btn_description">Speak Description</string>
+    <string name="voice_listening_status">Listening (%1$s)… Speak clearly, then review your text.</string>
+    <string name="voice_stop_listening">Stop</string>
+    <string name="voice_permission_denied">Microphone permission is required for voice input. You can grant permission or type manually.</string>
+    <string name="voice_transcribed_notice">Speech added to form. Please review and edit before submitting.</string>
+    <string name="cd_voice_input">Voice speech-to-text input</string>
+
+    <!-- Feature 13: Offline Reporting & Sync Queue -->
+    <string name="offline_save_draft_button">Save Offline Draft</string>
+    <string name="offline_save_for_sync_button">Save Offline for Later Sync</string>
+    <string name="offline_saved_confirmation">Saved locally to Offline Drafts. Sync whenever you are back online.</string>
+    <string name="offline_drafts_title">Offline Drafts &amp; Sync</string>
+    <string name="offline_drafts_subtitle">Queued complaints preserved across restarts until confirmed by server</string>
+    <string name="offline_sync_all_button">Sync Pending Drafts</string>
+    <string name="offline_syncing_all">Syncing drafts to server…</string>
+    <string name="offline_clear_submitted">Clear Submitted</string>
+    <string name="offline_empty_title">No Offline Drafts</string>
+    <string name="offline_empty_message">If you lose connectivity while reporting a civic issue, save it offline and sync it here once connected.</string>
+    <string name="offline_status_draft">Draft</string>
+    <string name="offline_status_pending">Pending Sync</string>
+    <string name="offline_status_syncing">Syncing…</string>
+    <string name="offline_status_submitted">Submitted</string>
+    <string name="offline_status_failed">Sync Failed</string>
+    <string name="offline_btn_sync_now">Sync Now</string>
+    <string name="offline_btn_edit">Edit</string>
+    <string name="offline_btn_delete">Delete</string>
+    <string name="offline_btn_open_issue">View Submitted</string>
+    <string name="dashboard_offline_banner_format">%1$d offline draft(s) waiting to sync</string>
+    <string name="profile_offline_drafts">Offline Drafts &amp; Sync Queue</string>
+
+    <!-- Feature 15, 16, 17, 20, 21, 23: SLA, Transparency, Guidance & Audit Filters -->
+    <string name="sla_section_label">SLA &amp; DEADLINE STATUS</string>
+    <string name="memory_predictive_note">Recurring pattern indicators below are derived from historical locality clusters and are distinct from active individual complaints.</string>
+    <string name="transparency_portal_title">Public Transparency Portal</string>
+    <string name="transparency_portal_subtitle">Public civic performance, locality metrics &amp; department ratings</string>
+    <string name="transparency_login_cta">Public Transparency Portal</string>
+    <string name="transparency_localities_section">PUBLIC LOCALITY SUMMARY</string>
+    <string name="transparency_privacy_note">Displays aggregate public civic metrics only. Personal citizen contact details are never exposed.</string>
+    <string name="guidance_title">Grievance Guidance</string>
+    <string name="guidance_subtitle">How CivicFix complaints are verified, routed, resolved &amp; escalated</string>
+    <string name="guidance_profile_cta">Civic Grievance Guidance</string>
+    <string name="guidance_disclaimer_title">Informational Guidance Only</string>
+    <string name="guidance_disclaimer_body">This guide explains standard municipal complaint workflows inside CivicFix and does not constitute official legal advice.</string>
+    <string name="guidance_workflow_section">COMPLAINT LIFECYCLE STAGES</string>
+    <string name="guidance_workflow_body">1. Pending: Submitted by citizen with GPS location and optional photo.\n2. Verified: Reviewed by a Super Administrator for validity.\n3. Assigned: Routed to a responsible municipal department and officer.\n4. In Progress: Field team has started work on the issue.\n5. Resolved: Department uploads after-work photo proof.\n6. Closed: Citizen confirms the resolution and may rate the service.\n7. Disputed / Escalated: Citizen disputes incomplete work or SLA threshold expires, escalating to Super Admin oversight.</string>
+    <string name="guidance_sla_section">SLA &amp; ESCALATION RULES</string>
+    <string name="guidance_sla_body">Each municipal department has a configured Service Level Agreement (SLA) response window (typically 72 hours unless customized per department). Overdue or disputed complaints are escalated for priority governance review.</string>
+    <string name="guidance_departments_section">ACTIVE MUNICIPAL DEPARTMENTS</string>
+    <string name="guidance_departments_loading">Loading active municipal departments…</string>
+    <string name="guidance_departments_empty">No active departments were returned by the server.</string>
+    <string name="gov_filter_all_time">All Time</string>
+    <string name="gov_filter_7d">Last 7 Days</string>
+    <string name="gov_filter_30d">Last 30 Days</string>
+    <string name="gov_audit_filter_action">Filter Action</string>
+    <string name="gov_audit_load_more">Load More Audit Entries</string>
+    <string name="gov_mod_mark_reviewed">Mark Reviewed</string>
+    <string name="offline_sync_summary_toast">Synced: %1$d • Failed: %2$d • Skipped: %3$d</string>
+    <string name="offline_dashboard_banner">%1$d offline draft(s) waiting to sync</string>
+    <string name="transparency_public_button">Public Transparency Portal</string>
+    <string name="transparency_no_localities">No locality statistics available yet.</string>
+    <string name="language_option_english">English</string>
+    <string name="language_option_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="action_close">Close</string>
+
+    <!-- V3 Features 11-25 Strings -->
+    <string name="v3_translate_preview_btn">Preview Translation</string>
+    <string name="v3_translate_preview_title">Administrative Translation Preview</string>
+    <string name="v3_translate_preview_loading">Generating translation preview…</string>
+    <string name="v3_jurisdiction_section_title">Ward / Jurisdiction</string>
+    <string name="v3_jurisdiction_detecting">Detecting ward/jurisdiction from GPS…</string>
+    <string name="v3_jurisdiction_detected_format">Detected: %1$s</string>
+    <string name="v3_jurisdiction_unconfigured">Ward boundaries not configured on server yet. Your GPS and locality will still be saved.</string>
+    <string name="v3_jurisdiction_not_matched">Location outside configured ward boundaries — tap Change to select manually.</string>
+    <string name="v3_jurisdiction_change_btn">Select / Change Ward</string>
+    <string name="v3_jurisdiction_dialog_title">Select Ward / Jurisdiction</string>
+    <string name="v3_jurisdiction_clear">Clear Selection</string>
+    <string name="v3_ai_suggested_dept_format">Suggested Department: %1$s (Advisory only — Super Admin approves assignment)</string>
+    <string name="v3_ai_code_not_configured">AI image analysis is not configured on the server (GEMINI_API_KEY missing). Select category manually.</string>
+    <string name="v3_ai_code_invalid_key">AI service API key is invalid on the server. Select category manually.</string>
+    <string name="v3_ai_code_quota_exceeded">AI service quota exceeded temporarily. Select category manually.</string>
+    <string name="v3_ai_code_model_unavailable">AI model is currently unavailable. Select category manually.</string>
+    <string name="v3_ai_code_low_confidence">AI confidence is below the 60%% threshold. Please review or choose a category manually.</string>
+
+    <!-- Feature 17: Predictive Hotspots -->
+    <string name="v3_predictive_section_title">PREDICTIVE RISK ADVISORIES (NON-ACTIVE)</string>
+    <string name="v3_predictive_disclaimer">Forecasts derived from historical complaint clusters. Predictions are advisory estimates and NOT active citizen complaints.</string>
+    <string name="v3_predictive_loading">Analyzing historical patterns for predictive hotspots…</string>
+    <string name="v3_predictive_insufficient_data">Insufficient historical data to generate reliable predictive risk clusters.</string>
+
+    <!-- Feature 18: Subscriptions -->
+    <string name="v3_sub_chip_subscriptions">Subscriptions</string>
+    <string name="v3_sub_add_btn">Add Subscription</string>
+    <string name="v3_sub_subscribe_issue">Follow Updates</string>
+    <string name="v3_sub_subscribed_issue">Following</string>
+    <string name="v3_sub_unsubscribe">Unsubscribe</string>
+    <string name="v3_sub_empty_title">No Active Subscriptions</string>
+    <string name="v3_sub_empty_body">Follow a complaint, locality, ward, or department to receive status and resolution alerts.</string>
+    <string name="v3_sub_dialog_title">Add Civic Subscription</string>
+    <string name="v3_sub_added_toast">Subscription added.</string>
+    <string name="v3_sub_removed_toast">Subscription removed.</string>
+
+    <!-- Features 24 & 25: Community Hub (Contributions, Leaderboard, Fraud Appeals) -->
+    <string name="v3_community_hub_cta">Community Contributions, Badges &amp; Appeals</string>
+    <string name="v3_community_hub_title">Community Impact &amp; Trust</string>
+    <string name="v3_community_hub_subtitle">Contribution points, civic tiers, leaderboard &amp; quality flag appeals</string>
+    <string name="v3_tab_my_impact">My Impact</string>
+    <string name="v3_tab_leaderboard">Leaderboard</string>
+    <string name="v3_tab_my_flags">My Flags</string>
+    <string name="v3_contrib_no_admin_notice">Contribution points and civic badges recognize constructive participation only and grant NO administrative or moderation privileges.</string>
+    <string name="v3_contrib_rules_header">How Points Are Earned</string>
+    <string name="v3_contrib_ledger_header">Recent Activity Ledger</string>
+    <string name="v3_contrib_empty_ledger">No contribution events recorded yet. Report verified civic issues or confirm resolutions to earn points.</string>
+    <string name="v3_leaderboard_empty">No leaderboard entries available yet.</string>
+    <string name="v3_flags_empty">No automated quality or fraud flags on your account.</string>
+    <string name="v3_flag_appeal_btn">Submit Appeal</string>
+    <string name="v3_flag_appeal_dialog_title">Appeal Automated Flag</string>
+    <string name="v3_flag_appeal_hint">Explain why this complaint or activity is genuine (min 10 characters)</string>
+    <string name="v3_flag_appeal_min_error">Please enter at least 10 characters explaining your appeal.</string>
+    <string name="v3_flag_appeal_submitted">Appeal submitted for Super Admin review.</string>
+
+    <!-- Feature 19 & 20: Ward Dashboard & Public Transparency -->
+    <string name="v3_transparency_wards_section">Ward Governance Performance</string>
+    <string name="v3_transparency_recent_public_section">Recent Sanitized Public Issues</string>
+    <string name="v3_transparency_no_wards">Ward boundaries are not yet configured on this server.</string>
+    <string name="v3_guidance_live_section">Official Guidance Articles</string>
+
+    <!-- Super Admin V3 Governance Tabs -->
+    <string name="gov_tab_wards">Wards &amp; Zones</string>
+    <string name="gov_tab_sla">SLA Policies</string>
+    <string name="gov_tab_fraud">Fraud Review</string>
+    <string name="gov_tab_rules_guidance">Rules &amp; Guidance</string>
+    <string name="gov_sla_evaluate_btn">Evaluate SLA Now</string>
+    <string name="gov_sla_create_policy_btn">Add SLA Policy</string>
+    <string name="gov_jurisdiction_create_btn">Add Ward / Jurisdiction</string>
+    <string name="gov_guidance_create_btn">Add Guidance Article</string>
+    <string name="gov_workload_advisory_label">Workload Recommendation (Advisory Only — Super Admin Decides)</string>
+    <string name="gov_workload_auto_balance_checkbox">Use server workload balancer to auto-pick least-loaded officer</string>
+
+    <!-- V4 AI, Verification, Linking, Lifecycle & Engagement -->
+    <string name="v4_ai_improve_btn">Improve Description with AI</string>
+    <string name="v4_ai_improving">Polishing description with AI…</string>
+    <string name="v4_ai_improve_dialog_title">AI Description Suggestion</string>
+    <string name="v4_ai_accept_btn">Accept Suggestion</string>
+    <string name="v4_ai_edit_btn">Edit Before Applying</string>
+    <string name="v4_ai_reject_btn">Keep Original</string>
+    <string name="gov_tab_verification">Verification &amp; Trust</string>
+    <string name="gov_tab_citizens">Citizens Directory</string>
+    <string name="gov_tab_recognition">Recognition &amp; Awards</string>
+    <string name="super_admin_citizen_dossier">Citizen Profile Dossier</string>
+    <string name="super_admin_trust_and_recognition_subtitle">Manual Trust Verification &amp; Government Recognition</string>
+    <string name="v4_ai_insights_section">AI Dashboard Insights &amp; Maintenance</string>
+    <string name="v4_personal_impact_header">Personal Verified Impact</string>
+    <string name="v4_locality_impact_header">Locality Resolution Outcomes</string>
+    <string name="v4_achievements_header">Civic Achievements</string>
+    <string name="v4_configure_weights_btn">Configure Trust Weights</string>
+
+    <!-- Appearance & Theme -->
+    <string name="profile_theme_button">Appearance Theme</string>
+    <string name="theme_dialog_title">Select App Theme</string>
+    <string name="theme_option_system">Follow System Default</string>
+    <string name="theme_option_light">Light Mode</string>
+    <string name="theme_option_dark">Dark Mode</string>
+
+    <!-- Map Layers -->
+    <string name="map_style_street">Street</string>
+    <string name="map_style_satellite">Satellite</string>
+    <string name="map_style_hybrid">Hybrid</string>
+    <string name="map_satellite_attribution">© Esri, Maxar, Earthstar Geographics</string>
+    <string name="map_hybrid_attribution">© Esri, Maxar • Reference © OpenStreetMap</string>
+
+    <!-- Anonymous Reporting & Privacy -->
+    <string name="report_anonymous_switch">Report Anonymously (Hide my name on public feeds &amp; map)</string>
+    <string name="report_privacy_blur_note">Citizen privacy: faces and vehicle number plates are automatically blurred on public feeds while administrators verify original evidence.</string>
+
+    <!-- Restricted Server Config -->
+    <string name="server_settings_restricted_notice">Authorized Server Configuration (Developer / Admin Access Only)</string>
+</resources>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CivicFix Core Brand Palette (Night Accessible Contrast) -->
+    <color name="civic_navy">#163559</color>
+    <color name="civic_navy_dark">#091628</color>
+    <color name="civic_navy_light">#3B82F6</color>
+    <color name="civic_navy_container">#1E3A5F</color>
+    <color name="civic_on_navy_container">#DBEAFE</color>
+    <color name="civic_text_brand">#93C5FD</color>
+
+    <color name="civic_teal">#14B8A6</color>
+    <color name="civic_teal_dark">#2DD4BF</color>
+    <color name="civic_teal_container">#134E4A</color>
+    <color name="civic_on_teal_container">#CCFBF1</color>
+
+    <!-- Role-Specific Header Accents -->
+    <color name="admin_slate">#0F1A2E</color>
+    <color name="admin_badge_bg">#1E1B4B</color>
+    <color name="admin_badge_fg">#C7D2FE</color>
+    <color name="dept_admin_header">#0D3334</color>
+    <color name="dept_admin_badge_bg">#134E4A</color>
+    <color name="dept_admin_badge_fg">#99F6E4</color>
+
+    <!-- Neutral Dark Surfaces & Text -->
+    <color name="civic_background">#0B1120</color>
+    <color name="civic_surface">#131C2E</color>
+    <color name="civic_surface_variant">#1E293B</color>
+    <color name="civic_outline">#334155</color>
+    <color name="civic_outline_subtle">#1E293B</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Semantic Status Colors (Dark Mode High Contrast) -->
+    <color name="status_pending_fg">#FCD34D</color>
+    <color name="status_pending_bg">#422006</color>
+
+    <color name="status_verified_fg">#93C5FD</color>
+    <color name="status_verified_bg">#172554</color>
+
+    <color name="status_assigned_fg">#C4B5FD</color>
+    <color name="status_assigned_bg">#2E1065</color>
+
+    <color name="status_in_progress_fg">#7DD3FC</color>
+    <color name="status_in_progress_bg">#0C4A6E</color>
+
+    <color name="status_resolved_fg">#86EFAC</color>
+    <color name="status_resolved_bg">#052E16</color>
+
+    <color name="status_closed_fg">#5EEAD4</color>
+    <color name="status_closed_bg">#134E4A</color>
+
+    <color name="status_rejected_fg">#FCA5A5</color>
+    <color name="status_rejected_bg">#450A0A</color>
+
+    <color name="status_escalated_fg">#FCA5A5</color>
+    <color name="status_escalated_bg">#450A0A</color>
+    <color name="status_escalated_border">#B91C1C</color>
+
+    <!-- Smart Priority Tier Colors -->
+    <color name="priority_critical_fg">#FCA5A5</color>
+    <color name="priority_critical_bg">#450A0A</color>
+    <color name="priority_high_fg">#FDBA74</color>
+    <color name="priority_high_bg">#431407</color>
+    <color name="priority_medium_fg">#FDE047</color>
+    <color name="priority_medium_bg">#422006</color>
+    <color name="priority_low_fg">#86EFAC</color>
+    <color name="priority_low_bg">#052E16</color>
+
+    <!-- Feedback Colors -->
+    <color name="civic_success">#4ADE80</color>
+    <color name="civic_success_bg">#052E16</color>
+    <color name="civic_warning">#FBBF24</color>
+    <color name="civic_warning_bg">#422006</color>
+    <color name="civic_error">#F87171</color>
+    <color name="civic_error_bg">#450A0A</color>
+</resources>
